@@ -1,30 +1,44 @@
-/* Własne tokeny Tailwinda – np. `--color-primary` daje klasy bg-primary, text-primary itd. */
 @theme {
-  /* Dodawanie kolorów */
-  /* --color-*: initial; wymusza tylko kolory zdefiniowane ręcznie, zalecane na późniejszych etapach implementacji */
-  --color-primary: #2851f7;
-  --color-primary-hover: #1f40d1;
-  --color-on-primary: #ffffff;
-  --color-background: #f5f6fa;
-  --color-surface: #ffffff;
-  --color-text: #1b1d24;
-  --color-text-muted: #6b7080;
-  --color-border: #d9dce5;
-  --color-danger: #d93025;
+  /* tło */
+  --color-bg-page: #03060d;
+  --color-bg-surface: #080e1c;
+  --color-bg-surface-raised: #0c1528;
+  --color-bg-input: #000000;
+  --color-bg-accent-subtle: #1f3b73;
+  --color-bg-error-subtle: #3a1516;
 
-  /* Dodawanie fontów */
-  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif; /* główny font */
+  /* tekst */
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #b4bed2;
+  --color-text-muted: #8a96b0;
+  --color-text-accent: #55d9c1;
+  --color-text-link: #29c7d9;
+  --color-text-on-accent: #03060d;
+  --color-text-error: #ff7d72;
 
-  /* Dodawanie tekstu */
-  --text-h1: 2.5rem; /* 40px */
-  --text-h1--line-heigth: 1.2; /* 120% */
-  --text-h1--font-weight: 700;
-  --text-h1--letter-spacing: -0.02em; /* -2% */
+  /* obramowania */
+  --color-border-default: #1c2a48;
+  --color-border-strong: #2a3a5c;
+  --color-border-focus: #29c7d9;
+  --color-border-error: #ff7d72;
+  --color-border-accent: #2995d9;
 
-  /* Promienie i cienie */
-  --radius-card: 16px;
-  --shadow-card: 0 4px 16px 0 rgb(0 0 0 / 0.08);
+  /* akcje (przyciski) */
+  --color-action-primary: #2467bf;
+  --color-action-primary-hover: #55d9c1;
+  --color-action-secondary-hover: #1f3b73;
 
-  /* Szerokość i dopasowania */
-  --container-app: 1280px;
+  /* ikony */
+  --color-icon-default: #b4bed2;
+  --color-icon-accent: #29c7d9;
+
+  /* komunikaty */
+  --color-feedback-success: #55d9c1;
+  --color-feedback-warning: #f4b860;
+
+  /* kategorie wydarzeń */
+  --color-category-workshop: #2995d9;
+  --color-category-culture: #55d9c1;
+  --color-category-science: #29c7d9;
+  --color-category-sport: #f4b860;
 }
